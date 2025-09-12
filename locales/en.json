@@ -1,0 +1,264 @@
+{
+  "nav": {
+    "brand": "AI Cartoon Generator",
+    "home": "Home",
+    "converter": "AI Converter",
+    "features": "Features",
+    "gallery": "Cartoon Gallery",
+    "howItWorks": "How It Works",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "startConverting": "Start Converting"
+  },
+  "hero": {
+    "title": "AI Cartoon Generator",
+    "subtitle": "Free Photo to Cartoon Converter",
+    "description": "Free online AI cartoon generator. Convert photos to cartoons instantly with 80+ styles including anime, Disney, manga. No signup required, high-quality results.",
+    "uploadButton": "Upload Image",
+    "tryDemo": "Try Demo"
+  },
+  "features": {
+    "title": "Best AI Cartoon Generator Features",
+    "subtitle": "Professional AI cartoon maker with cutting-edge technology for photo to cartoon conversion",
+    "items": [
+      {
+        "title": "80+ AI Cartoon Styles",
+        "description": "Free cartoon converter with anime, Disney, manga, and 80+ unique styles. Perfect AI art generator for any photo."
+      },
+      {
+        "title": "Lightning Fast Processing",
+        "description": "AI cartoon generator delivers results in 10-30 seconds. Fastest online cartoon maker with instant download."
+      },
+      {
+        "title": "High-Quality 4K Output",
+        "description": "Professional AI cartoon converter produces crisp, vibrant 4K cartoon artwork from your photos."
+      },
+      {
+        "title": "100% Privacy Protection",
+        "description": "Secure AI cartoon generator - photos auto-deleted after conversion. Your privacy is our priority."
+      },
+      {
+        "title": "Easy 3-Step Process",
+        "description": "Simple upload → choose cartoon style → download. Best user-friendly AI photo to cartoon converter."
+      },
+      {
+        "title": "Mobile-Optimized",
+        "description": "AI cartoon maker works perfectly on desktop, tablet, and mobile. Convert photos to cartoons anywhere."
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Transform your photos in 3 simple steps",
+    "steps": [
+      {
+        "step": "1",
+        "title": "Upload Your Photo",
+        "description": "Choose any photo from your device. We support JPG, PNG, and WEBP formats."
+      },
+      {
+        "step": "2",
+        "title": "Select Cartoon Style",
+        "description": "Browse through 80+ unique cartoon styles and pick your favorite."
+      },
+      {
+        "step": "3",
+        "title": "Download Result",
+        "description": "Get your stunning cartoon image in high resolution within seconds."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Users Say About Our AI Cartoon Generator",
+    "subtitle": "Join thousands of satisfied AI cartoon generator users worldwide",
+    "items": [
+      {
+        "name": "Sarah Johnson",
+        "role": "Digital Artist",
+        "content": "This AI cartoon generator is absolutely amazing! The quality surpasses any other cartoon converter I've tried. The AI perfectly captured the essence of my photo while giving it a beautiful cartoon style. As a professional artist, I'm impressed by how this AI cartoon maker produces such authentic results. Highly recommended for anyone looking for the best cartoon generator!",
+        "rating": 5
+      },
+      {
+        "name": "Mike Chen",
+        "role": "Social Media Manager",
+        "content": "Perfect AI cartoon generator for creating unique profile pictures and social media content! The variety of styles in this cartoon converter is incredible - from anime to Disney styles. I use this AI cartoon maker daily for client projects, and the results consistently exceed expectations. Best free cartoon generator available online!",
+        "rating": 5
+      },
+      {
+        "name": "Emma Davis",
+        "role": "Content Creator",
+        "content": "Super fast and easy to use AI cartoon generator! I've been using this cartoon converter for all my cartoon avatar needs, and the results are consistently fantastic. This AI cartoon maker saves me hours compared to manual drawing. The speed and quality of this cartoon generator make it indispensable for content creation. Game-changer for digital artists!",
+        "rating": 5
+      }
+    ]
+  },
+  "faq": {
+    "title": "AI Cartoon Generator FAQ - Everything You Need to Know",
+    "subtitle": "Get answers about our free AI cartoon generator and photo to cartoon converter",
+    "items": [
+      {
+        "question": "What is an AI cartoon generator and how does it work?",
+        "answer": "An AI cartoon generator is an advanced artificial intelligence tool that transforms your photos into stunning cartoon artwork. Our free AI cartoon generator uses cutting-edge machine learning algorithms to analyze your image and apply 80+ different cartoon styles including anime, Disney, manga, and caricature styles. Simply upload your photo, choose your preferred cartoon style, and our AI cartoon maker will create high-quality cartoon art in seconds."
+      },
+      {
+        "question": "Is this AI cartoon generator really free to use?",
+        "answer": "Yes! Our AI cartoon generator offers a completely free tier with no signup required. You can convert photos to cartoons online free with our basic AI cartoon converter. We also offer premium features for users who want access to exclusive cartoon styles, higher resolution outputs, and batch processing capabilities. Our free AI cartoon maker includes 30+ styles with no watermark on downloads."
+      },
+      {
+        "question": "What image formats does your AI cartoon generator support?",
+        "answer": "Our AI cartoon generator supports all popular image formats including JPG, JPEG, PNG, and WEBP. For optimal results with our cartoon converter, we recommend using high-quality photos with good lighting. The maximum file size is 10MB, and images between 512x512 and 2048x2048 pixels work best with our AI cartoon maker. You can upload selfies, portraits, pet photos, or any image you want to transform into cartoon art."
+      },
+      {
+        "question": "How long does the AI cartoon conversion process take?",
+        "answer": "Our AI cartoon generator is incredibly fast! Most photo to cartoon conversions complete within 10-30 seconds. The processing time depends on your image size and the complexity of the cartoon style you choose. Simple anime filters may take 5-10 seconds, while detailed Disney-style cartoons or 3D cartoon effects might take 20-30 seconds. Our AI cartoon converter is optimized for speed without compromising quality."
+      },
+      {
+        "question": "Can I use AI cartoon generator images for commercial purposes?",
+        "answer": "Absolutely! When you use our AI cartoon generator to convert photos to cartoons, you retain full commercial rights to the generated artwork. You can use your AI-generated cartoons for business logos, marketing materials, social media content, merchandise, book illustrations, and any commercial project. Our AI cartoon maker creates original artwork based on your photo, giving you unique cartoon images you can monetize."
+      },
+      {
+        "question": "Is my privacy protected when using this AI cartoon generator?",
+        "answer": "Your privacy is our top priority. Our AI cartoon generator processes your images securely and automatically deletes them from our servers after conversion. We don't store your photos, share them with third parties, or use them to train our AI models. Our cartoon converter uses encrypted connections, and we follow strict GDPR and CCPA compliance standards. You can use our AI cartoon maker with complete confidence that your personal photos remain private."
+      },
+      {
+        "question": "What cartoon styles are available in your AI cartoon generator?",
+        "answer": "Our AI cartoon generator offers 80+ unique cartoon styles including popular options like anime, manga, Disney, Pixar, caricature, 3D cartoon, comic book, pop art, and many more. Each style in our cartoon converter is carefully trained to produce authentic results. Whether you want a Japanese anime look, classic Disney animation style, or modern 3D cartoon effects, our AI cartoon maker has the perfect style for your photo. New cartoon styles are added monthly."
+      },
+      {
+        "question": "Can I edit or customize the cartoon after AI generation?",
+        "answer": "Yes! Our AI cartoon generator includes built-in editing tools that let you fine-tune your cartoon artwork. After converting your photo to cartoon, you can adjust colors, brightness, contrast, and saturation. You can also change backgrounds, add text bubbles, apply filters, and make other customizations. Our cartoon maker provides layer-based editing so you can modify specific elements while preserving the AI-generated cartoon style."
+      },
+      {
+        "question": "Does your AI cartoon generator work on mobile devices?",
+        "answer": "Our AI cartoon generator is fully optimized for mobile devices! You can convert photos to cartoons directly from your smartphone or tablet without downloading any app. The cartoon converter works perfectly on iOS and Android devices, supporting both portrait and landscape orientations. Our mobile-optimized AI cartoon maker maintains the same high-quality results and fast processing speed as the desktop version. Simply visit our website on your mobile browser to start creating cartoons."
+      },
+      {
+        "question": "What's the difference between your AI cartoon generator and other cartoon apps?",
+        "answer": "Our AI cartoon generator stands out with superior technology, more cartoon styles (80+ vs 10-20), faster processing, and better output quality. Unlike basic cartoon filters, our AI cartoon maker uses advanced machine learning trained on millions of images to create authentic cartoon artwork. We offer more anime styles, Disney-quality results, professional-grade caricature effects, and unique 3D cartoon options that other cartoon converters can't match. Plus, our AI cartoon generator is completely free to try."
+      },
+      {
+        "question": "Can the AI cartoon generator handle group photos or just individual portraits?",
+        "answer": "Our AI cartoon generator excels at both individual portraits and group photos! The AI cartoon converter can detect and transform multiple faces in a single image, applying consistent cartoon styling to everyone in the photo. Whether it's a family portrait, wedding photo, or group selfie, our cartoon maker will create beautiful cartoon artwork for each person while maintaining the overall composition. Group photo cartoon conversion may take slightly longer but produces equally stunning results."
+      },
+      {
+        "question": "Do you offer batch processing for multiple photos in your AI cartoon generator?",
+        "answer": "Yes! Our premium AI cartoon generator includes powerful batch processing capabilities. You can upload multiple photos at once and apply the same cartoon style to all images, or choose different styles for each photo. This cartoon converter feature is perfect for creating consistent cartoon avatars for teams, converting entire photo albums, or processing content for social media campaigns. Our batch AI cartoon maker saves hours compared to processing images individually."
+      },
+      {
+        "question": "What resolution and quality can I expect from the AI cartoon generator?",
+        "answer": "Our AI cartoon generator produces high-resolution cartoon artwork up to 4K quality (3840x3840 pixels). The cartoon converter maintains excellent detail preservation, vibrant colors, and smooth gradients. You can choose from multiple output resolutions based on your needs - from web-optimized 512px to print-ready 4K. Our AI cartoon maker uses advanced upscaling technology to ensure crisp, professional-quality results whether you're creating social media content or large format prints."
+      },
+      {
+        "question": "Is there a limit to how many photos I can convert with your AI cartoon generator?",
+        "answer": "Our free AI cartoon generator allows you to convert up to 5 photos per day with no account required. For users who need unlimited access to our cartoon converter, we offer affordable premium plans. Premium subscribers get unlimited photo to cartoon conversions, access to all 80+ cartoon styles, priority processing, and advanced features like batch processing and API access. Whether you're a casual user or professional designer, our AI cartoon maker has the right plan for your needs."
+      },
+      {
+        "question": "Can I integrate your AI cartoon generator into my own app or website?",
+        "answer": "Absolutely! We offer a powerful API for developers who want to integrate our AI cartoon generator into their applications. The cartoon converter API provides access to all 80+ cartoon styles, batch processing, and high-resolution outputs. Documentation includes code examples for popular programming languages. Many businesses use our AI cartoon maker API to add photo to cartoon functionality to their apps, websites, and creative tools. Contact us for API access and pricing information."
+      },
+      {
+        "question": "Do I need to create an account to use the AI cartoon generator?",
+        "answer": "No account required! Our AI cartoon generator is designed for immediate use. You can start converting photos to cartoons right away without signing up, providing email, or creating passwords. Simply visit our cartoon converter, upload your image, select a style, and download your cartoon artwork. For users who want to save their work or access premium features, we offer optional account creation with additional benefits like conversion history and exclusive AI cartoon maker styles."
+      },
+      {
+        "question": "Can I share my AI cartoon generator results on social media?",
+        "answer": "Absolutely! Our AI cartoon generator creates perfect content for social media sharing. All cartoon images generated by our cartoon converter are optimized for platforms like Instagram, Facebook, TikTok, Twitter, and LinkedIn. You can directly share your AI-generated cartoons, use them as profile pictures, create engaging posts, or build your social media presence. Our AI cartoon maker produces high-quality images that look great across all social media platforms and help boost engagement."
+      },
+      {
+        "question": "How do I get customer support for the AI cartoon generator?",
+        "answer": "We provide comprehensive customer support for all AI cartoon generator users! You can reach our support team through multiple channels: email support at support@ai-cartoon-figure.club, live chat on our website, or through our help center with detailed guides and tutorials. Our cartoon converter support team responds within 24 hours and helps with technical issues, style recommendations, billing questions, and general AI cartoon maker guidance. Premium users get priority support with faster response times."
+      }
+    ]
+  },
+  "footer": {
+    "description": "Transform your photos into stunning cartoon art with AI technology.",
+    "quickLinks": "Quick Links",
+    "support": "Support",
+    "legal": "Legal",
+    "links": {
+      "home": "Home",
+      "styles": "Styles",
+      "howItWorks": "How It Works",
+      "pricing": "Pricing",
+      "contact": "Contact",
+      "help": "Help Center",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "copyright": "© 2025 AI Cartoon Figure. All rights reserved.",
+    "contact": "support@ai-cartoon-figure.club"
+  },
+  "converter": {
+    "title": "AI Cartoon Converter",
+    "subtitle": "Transform your image with advanced styles",
+    "uploadArea": "Upload Image",
+    "dragDrop": "Or drag image here, paste image or URL",
+    "supportedFormats": "jpeg, png, webp images allowed",
+    "chooseStyles": "Choose Styles",
+    "availableStyles": "Available Styles (80)",
+    "qualityModel": "Quality Model",
+    "aspectRatio": "Aspect Ratio",
+    "convertButton": "Convert to Cartoon",
+    "processing": "Processing...",
+    "download": "Download Result"
+  },
+  "imageConverter": {
+    "title": "AI Cartoon Converter",
+    "subtitle": "Transform your image with advanced AI styles powered by Volcengine",
+    "uploadImage": "Upload Image",
+    "clickToUpload": "Click here to upload",
+    "dragAndDrop": "or drag and drop your image",
+    "fileFormats": "JPEG, PNG, WEBP (max 10MB)",
+    "chooseStyle": "Choose Style",
+    "uploading": "Uploading...",
+    "readyForConversion": "Ready for conversion",
+    "converting": "Converting...",
+    "convertToCartoon": "Convert to Cartoon",
+    "generatedResults": "Generated Results",
+    "downloadResult": "Download Result",
+    "convertAnother": "Convert Another Image",
+    "imagesWillAppear": "Generated images will appear here",
+    "uploadToStart": "Upload an image and select a style to get started"
+  },
+    "gallery": {
+    "title": "AI Cartoon Converter Gallery",
+    "subtitle": "Explore our diverse collection of cartoon styles",
+    "styles": {
+      "3dEra": "3D Era Game Style",
+      "3dMovie": "3D Movie Style",
+      "blueLine": "Blue Line Style",
+      "cartoon": "Cartoon Art Style",
+      "comicFuture": "Comic Future Style",
+      "disney": "Disney 3D Style",
+      "pastel": "Pastel Style",
+      "princess": "Princess Style",
+      "waterInk": "Water Ink Style"
+    }
+  },
+  "styles": {
+    "ghibli": "Studio Ghibli",
+    "disney_3d": "3D Disney",
+    "real_mix": "Realistic Mix",
+    "pastel_boys": "Pastel Boys",
+    "cartoon": "Cartoon Style",
+    "makoto": "Makoto Style",
+    "rev_animated": "Princess Animated",
+    "blueline": "Blue Line",
+    "water_ink": "Water Ink",
+    "monet": "New Monet Garden",
+    "water_paint": "Water Paint",
+    "comic_monet": "Comic Monet",
+    "comic_marvel": "Marvel Comic",
+    "comic_future": "Future Comic",
+    "exquisite": "Exquisite Style",
+    "pretty_ink": "Pretty Ink",
+    "pretty_light": "Pretty Light",
+    "ceramics": "Ceramics Style",
+    "chinese": "Chinese Style",
+    "clay_3d": "3D Clay",
+    "clay_bubble": "Clay Bubble",
+    "3d_era": "3D Era Gaming",
+    "3d_movie": "3D Movie",
+    "3d_doll": "3D Doll"
+  }
+}

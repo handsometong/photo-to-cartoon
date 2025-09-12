@@ -1,0 +1,45 @@
+{
+  "name": "ai-cartoon-generator",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "build:cloudflare": "next build",
+    "dev": "next dev",
+    "dev:server": "node server.js",
+    "dev:cloudflare": "wrangler pages dev out",
+    "lint": "next lint",
+    "start": "next start",
+    "deploy": "npm run build:cloudflare && wrangler pages deploy out --project-name ai-cartoon-generator-dev",
+    "deploy:production": "npm run build:cloudflare && wrangler pages deploy out --project-name ai-cartoon-generator"
+  },
+  "dependencies": {
+    "@formatjs/intl-localematcher": "^0.6.1",
+    "@types/negotiator": "^0.6.4",
+    "autoprefixer": "^10.4.20",
+    "dotenv": "^17.2.1",
+    "express": "latest",
+    "fs": "latest",
+    "geist": "^1.3.1",
+    "lucide-react": "^0.454.0",
+    "multer": "latest",
+    "negotiator": "^1.0.0",
+    "next": "15.2.4",
+    "node-fetch": "^3.3.2",
+    "path": "latest",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.9",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9.33.0",
+    "eslint-config-next": "^15.5.0",
+    "postcss": "^8.5",
+    "tailwindcss": "^4.1.9",
+    "tw-animate-css": "1.3.3",
+    "typescript": "^5"
+  }
+}

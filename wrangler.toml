@@ -1,0 +1,20 @@
+name = "ai-cartoon-generator"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "out"
+
+# 生产环境默认配置
+vars = { ENVIRONMENT = "production" }
+
+# R2 存储桶绑定
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "ai-cartoon-uploads"
+
+# 开发环境配置
+[env.preview]
+name = "ai-cartoon-generator-dev"
+vars = { ENVIRONMENT = "development" }
+
+[[env.preview.r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "ai-cartoon-uploads-dev"

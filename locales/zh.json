@@ -1,0 +1,228 @@
+{
+  "nav": {
+    "brand": "卡通AI",
+    "home": "首页",
+    "converter": "AI转换器",
+    "features": "功能特点",
+    "gallery": "卡通画廊",
+    "howItWorks": "使用方法",
+    "faq": "常见问题",
+    "blog": "博客",
+    "startConverting": "立即开始"
+  },
+  "hero": {
+    "title": "将您的照片转换为",
+    "subtitle": "精美卡通",
+    "description": "使用我们先进的AI技术将任何照片转换为精美的卡通艺术。从80多种独特风格中选择，几秒钟内获得专业效果。",
+    "uploadButton": "上传图片",
+    "tryDemo": "试用演示"
+  },
+  "features": {
+    "title": "为什么选择AI卡通人物？",
+    "subtitle": "采用尖端AI技术的专业卡通转换",
+    "items": [
+      {
+        "title": "80多种卡通风格",
+        "description": "从动漫到迪士尼风格，从我们丰富的卡通风格集合中选择。"
+      },
+      {
+        "title": "闪电般快速",
+        "description": "通过我们优化的AI处理，仅需10-30秒即可获得卡通结果。"
+      },
+      {
+        "title": "高质量输出",
+        "description": "专业级结果，具有清晰的细节和鲜艳的色彩。"
+      },
+      {
+        "title": "隐私保护",
+        "description": "您的照片经过安全处理，转换后自动删除。"
+      },
+      {
+        "title": "易于使用",
+        "description": "简单的3步流程：上传、选择风格、下载您的卡通。"
+      },
+      {
+        "title": "移动友好",
+        "description": "在所有设备上完美运行 - 桌面、平板和手机。"
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "使用方法",
+    "subtitle": "通过3个简单步骤转换您的照片",
+    "steps": [
+      {
+        "step": "1",
+        "title": "上传您的照片",
+        "description": "从您的设备选择任何照片。我们支持JPG、PNG和WEBP格式。"
+      },
+      {
+        "step": "2",
+        "title": "选择卡通风格",
+        "description": "浏览80多种独特的卡通风格并选择您的最爱。"
+      },
+      {
+        "step": "3",
+        "title": "下载结果",
+        "description": "几秒钟内获得高分辨率的精美卡通图像。"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "用户对AI卡通生成器的评价",
+    "subtitle": "加入全球数千名满意的AI卡通生成器用户",
+    "items": [
+      {
+        "name": "张小雅",
+        "role": "数字艺术家",
+        "content": "这个AI卡通生成器质量惊人！比我试过的任何其他卡通转换器都要好。AI完美捕捉了我照片的精髓，同时赋予了它美丽的卡通风格。作为专业艺术家，我对这个AI卡通制作器能产生如此真实的效果印象深刻。强烈推荐给任何寻找最佳卡通生成器的人！",
+        "rating": 5
+      },
+      {
+        "name": "李明",
+        "role": "社交媒体经理",
+        "content": "完美的AI卡通生成器，用于创建独特的头像和社交媒体内容！这个卡通转换器的风格多样性令人难以置信——从动漫到迪士尼风格应有尽有。我每天都使用这个AI卡通制作器处理客户项目，结果始终超出预期。这是网上最好的免费卡通生成器！",
+        "rating": 5
+      },
+      {
+        "name": "王小美",
+        "role": "内容创作者",
+        "content": "超级快速且易于使用的AI卡通生成器！我一直在使用这个卡通转换器来满足所有卡通头像需求，结果始终非常棒。这个AI卡通制作器比手动绘图节省了我数小时的时间。这个卡通生成器的速度和质量使其成为内容创作不可或缺的工具。对数字艺术家来说真是游戏改变者！",
+        "rating": 5
+      }
+    ]
+  },
+  "faq": {
+    "title": "AI卡通生成器常见问题 - 您需要了解的一切",
+    "subtitle": "获取有关我们免费AI卡通生成器和照片卡通转换器的答案",
+    "items": [
+      {
+        "question": "支持哪些图像格式？",
+        "answer": "我们支持JPG、PNG和WEBP格式。为获得最佳效果，请使用光线良好的高质量图像。"
+      },
+      {
+        "question": "转换需要多长时间？",
+        "answer": "大多数转换在10-30秒内完成，具体取决于图像大小和所选风格。"
+      },
+      {
+        "question": "我的数据安全和私密吗？",
+        "answer": "是的，绝对安全。您上传的图像经过安全处理，转换后会自动从我们的服务器中删除。"
+      },
+      {
+        "question": "我可以商业使用这些卡通吗？",
+        "answer": "是的，您拥有生成的卡通图像的完全使用权，可用于个人和商业目的。"
+      },
+      {
+        "question": "最大图像大小是多少？",
+        "answer": "您可以上传最大10MB的图像。我们建议使用512x512到2048x2048像素之间的图像以获得最佳效果。"
+      },
+      {
+        "question": "你们提供退款吗？",
+        "answer": "如果您对我们的服务不满意，我们提供30天退款保证。"
+      },
+      {
+        "question": "使用AI卡通生成器需要注册账户吗？",
+        "answer": "不需要注册！我们的AI卡通生成器可以立即使用。您无需注册、提供邮箱或创建密码，就能开始将照片转换为卡通。只需访问我们的卡通转换器，上传图片，选择风格，然后下载您的卡通作品。对于想要保存作品或使用高级功能的用户，我们提供可选的账户创建，享受转换历史和专属AI卡通制作器风格等额外福利。"
+      },
+      {
+        "question": "我可以在社交媒体上分享AI卡通生成器的结果吗？",
+        "answer": "当然可以！我们的AI卡通生成器创建的内容非常适合社交媒体分享。卡通转换器生成的所有卡通图像都针对Instagram、Facebook、TikTok、Twitter和LinkedIn等平台进行了优化。您可以直接分享AI生成的卡通，用作头像，创建引人入胜的帖子，或建立您的社交媒体形象。我们的AI卡通制作器产生的高质量图像在所有社交媒体平台上都表现出色，有助于提高互动率。"
+      },
+      {
+        "question": "如何获得AI卡通生成器的客户支持？",
+        "answer": "我们为所有AI卡通生成器用户提供全面的客户支持！您可以通过多种渠道联系我们的支持团队：发送邮件至support@ai-cartoon-figure.club、网站在线聊天，或访问我们的帮助中心查看详细指南和教程。我们的卡通转换器支持团队24小时内回复，帮助解决技术问题、风格推荐、计费问题和一般AI卡通制作器指导。高级用户享有优先支持，响应时间更快。"
+      }
+    ]
+  },
+  "footer": {
+    "description": "使用AI技术将您的照片转换为精美的卡通艺术。",
+    "quickLinks": "快速链接",
+    "support": "支持",
+    "legal": "法律",
+    "links": {
+      "home": "首页",
+      "styles": "风格",
+      "howItWorks": "使用方法",
+      "pricing": "价格",
+      "contact": "联系我们",
+      "help": "帮助中心",
+      "privacy": "隐私政策",
+      "terms": "服务条款"
+    },
+    "copyright": "© 2025 AI卡通人物。保留所有权利。",
+    "contact": "support@ai-cartoon-figure.club"
+  },
+  "converter": {
+    "title": "AI卡通转换器",
+    "subtitle": "使用高级风格转换您的图像",
+    "uploadArea": "上传图片",
+    "dragDrop": "或拖拽图片到这里，粘贴图片或URL",
+    "supportedFormats": "支持jpeg、png、webp图像格式",
+    "chooseStyles": "选择风格",
+    "availableStyles": "可用风格 (80)",
+    "qualityModel": "质量模型",
+    "aspectRatio": "宽高比",
+    "convertButton": "转换为卡通",
+    "processing": "处理中...",
+    "download": "下载结果"
+  },
+  "imageConverter": {
+    "title": "AI卡通转换器",
+    "subtitle": "使用火山引擎强大AI技术转换您的图像",
+    "uploadImage": "上传图片",
+    "clickToUpload": "点击这里上传",
+    "dragAndDrop": "或拖拽您的图片到这里",
+    "fileFormats": "支持JPEG、PNG、WEBP格式 (最大10MB)",
+    "chooseStyle": "选择风格",
+    "uploading": "上传中...",
+    "readyForConversion": "准备转换",
+    "converting": "转换中...",
+    "convertToCartoon": "转换为卡通",
+    "generatedResults": "生成结果",
+    "downloadResult": "下载结果",
+    "convertAnother": "转换其他图片",
+    "imagesWillAppear": "生成的图片将显示在这里",
+    "uploadToStart": "上传图片并选择风格开始使用"
+  },
+  "gallery": {
+    "title": "AI卡通转换器风格画廊",
+    "subtitle": "探索我们多样化的卡通风格集合",
+    "styles": {
+      "3dEra": "3D时代游戏风格",
+      "3dMovie": "3D电影风格",
+      "blueLine": "蓝线风格",
+      "cartoon": "卡通艺术风格",
+      "comicFuture": "未来漫画风格",
+      "disney": "迪士尼3D风格",
+      "pastel": "粉彩风格",
+      "princess": "公主风格",
+      "waterInk": "水墨风格"
+    }
+  },
+  "styles": {
+    "ghibli": "吉卜力",
+    "disney_3d": "3D迪士尼",
+    "real_mix": "写实风",
+    "pastel_boys": "天使风",
+    "cartoon": "动漫风",
+    "makoto": "日漫风",
+    "rev_animated": "公主风",
+    "blueline": "梦幻风",
+    "water_ink": "水墨风",
+    "monet": "新莫奈花园",
+    "water_paint": "水彩风",
+    "comic_monet": "莫奈花园",
+    "comic_marvel": "精致美漫",
+    "comic_future": "赛博机械",
+    "exquisite": "精致韩漫",
+    "pretty_ink": "国风-水墨",
+    "pretty_light": "浪漫光影",
+    "ceramics": "陶瓷娃娃",
+    "chinese": "中国红",
+    "clay_3d": "丑萌粘土",
+    "clay_bubble": "可爱玩偶",
+    "3d_era": "3D-游戏_Z时代",
+    "3d_movie": "动画电影",
+    "3d_doll": "玩偶"
+  }
+}
