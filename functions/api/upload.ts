@@ -56,7 +56,6 @@ export const onRequestPost = async (context: Context) => {
 
     // 生成唯一文件名
     const uniqueSuffix = Date.now() + "-" + Math.round(Math.random() * 1e9);
-    const fileExtension = imageFile.name.split('.').pop();
     const filename = `image-${uniqueSuffix}.${fileExtension}`;
 
     // 上传到Cloudflare R2
