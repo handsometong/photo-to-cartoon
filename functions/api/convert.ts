@@ -435,9 +435,27 @@ export const onRequestPost: ExportedHandler<Env> = async (context) => {
     }
 
     // 返回成功响应
+    // 处理 binary_data_base64，添加 data:image/jpeg;base64 头部
+    const processedData = {
+      ...volcData.data,
+      binary_data_base64: volcData.data.binary_data_base64?.map((base64: string) => {
+        if (!base64 || base64.trim() === '') {
+          return base64;
+        }
+        // 检查是否已经包含 data URI 头部
+        if (base64.startsWith('data:image/')) {
+          return base64;
+        }
+        // 检查是否是 PNG 格式（以 iVBORw0KGgo 开头）
+        const isPng = base64.startsWith('iVBORw0KGgo');
+        const mimeType = isPng ? 'image/png' : 'image/jpeg';
+        return `data:${mimeType};base64,${base64}`;
+      })
+    };
+
     return new Response(JSON.stringify({
       success: true,
-      data: volcData.data,
+      data: processedData,
       message: 'Conversion completed successfully'
     }), {
       status: 200,

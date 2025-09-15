@@ -303,17 +303,18 @@ export default function ImageConverter() {
               .map((base64: string, index: number) => {
                 console.log(`Processing image ${index}, base64 length: ${base64.length}`)
 
-                // Handle base64 that might already include data URI prefix
-                let cleanBase64 = base64
-                if (base64.includes(',')) {
-                  cleanBase64 = base64.split(',')[1]
+                // If the base64 already includes data URI prefix, use it directly
+                if (base64.startsWith('data:image/')) {
+                  console.log(`Using existing data URL: ${base64.substring(0, 100)}...`)
+                  return base64
                 }
 
+                // Otherwise, create data URL (for backward compatibility)
                 // Check if it's PNG (starts with iVBORw0KGgo) or JPEG
-                const isPng = cleanBase64.startsWith('iVBORw0KGgo')
+                const isPng = base64.startsWith('iVBORw0KGgo')
                 const mimeType = isPng ? 'image/png' : 'image/jpeg'
 
-                const dataUrl = `data:${mimeType};base64,${cleanBase64}`
+                const dataUrl = `data:${mimeType};base64,${base64}`
                 console.log(`Created data URL: ${dataUrl.substring(0, 100)}...`)
 
                 return dataUrl
