@@ -284,16 +284,40 @@ export default function ImageConverter() {
         const data = await response.json()
         console.log('Conversion response:', data)
         
-        // Check for converted images in the correct response format
-        if (data.success && data.data && data.data.convertedImages && data.data.convertedImages.length > 0) {
-          setConvertedImages(data.data.convertedImages)
-          setProgress(100)
-          
-          // Track conversion completion
-          const duration = Date.now() - startTime
-          trackConversionComplete(selectedStyleObj.id, duration)
+        // Handle different response formats
+        if (data.success) {
+          let images = []
+
+          // Handle real API response format
+          if (data.data && data.data.binary_data_base64 && data.data.binary_data_base64.length > 0) {
+            // Convert base64 array to data URLs
+            images = data.data.binary_data_base64.map((base64: string, index: number) => {
+              // Determine MIME type based on index or format
+              const mimeType = data.data.format === 'png' ? 'image/png' : 'image/jpeg'
+              return `data:${mimeType};base64,${base64}`
+            })
+          }
+          // Handle mock response format
+          else if (data.data && data.data.convertedImages && data.data.convertedImages.length > 0) {
+            images = data.data.convertedImages
+          }
+          // Handle single image format
+          else if (data.data && data.data.image) {
+            images = [data.data.image]
+          }
+
+          if (images.length > 0) {
+            setConvertedImages(images)
+            setProgress(100)
+
+            // Track conversion completion
+            const duration = Date.now() - startTime
+            trackConversionComplete(selectedStyleObj.id, duration)
+          } else {
+            console.error('No images in response:', data)
+          }
         } else {
-          console.error('No images in response:', data)
+          console.error('API returned error:', data)
         }
       } else {
         const errorData = await response.json()
