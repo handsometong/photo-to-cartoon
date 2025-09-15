@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useRef } from "react"
+import { useState } from "react"
 import { useI18n } from '../lib/i18n-provider'
 import { trackImageUpload, trackStyleSelection, trackConversion, trackConversionComplete, trackDownload } from '@/lib/analytics'
 
@@ -13,7 +13,6 @@ export default function ImageConverter() {
   const [converting, setConverting] = useState(false)
   const [convertedImages, setConvertedImages] = useState<string[]>([])
   const [selectedStyle, setSelectedStyle] = useState("ghibli")
-  const [taskId, setTaskId] = useState<string | null>(null)
   const [progress, setProgress] = useState(0)
   const [dragActive, setDragActive] = useState(false)
 
@@ -168,7 +167,6 @@ export default function ImageConverter() {
     setSelectedFile(null)
     setUploadedFileName("")
     setConvertedImages([])
-    setTaskId(null)
     setProgress(0)
     setConverting(false)
     setUploading(false)
@@ -209,7 +207,6 @@ export default function ImageConverter() {
           const data = await response.json()
           if (data.success && data.data && data.data.filename) {
             setUploadedFileName(data.data.filename)
-            console.log('File uploaded successfully:', data.data.filename)
           } else {
             console.error('Upload failed: Invalid response format', data)
             throw new Error('Invalid response format')
@@ -282,9 +279,6 @@ export default function ImageConverter() {
 
       if (response.ok) {
         const data = await response.json()
-        console.log('Conversion response:', data)
-        console.log('Binary data base64:', data.data?.binary_data_base64)
-        console.log('Binary data length:', data.data?.binary_data_base64?.length)
 
         // Handle different response formats
         if (data.success) {
@@ -292,34 +286,7 @@ export default function ImageConverter() {
 
           // Handle real API response format
           if (data.data && data.data.binary_data_base64 && data.data.binary_data_base64.length > 0) {
-            console.log('All binary_data_base64 entries:')
-            data.data.binary_data_base64.forEach((base64: string, i: number) => {
-              console.log(`Entry ${i}: length=${base64.length}, first 50 chars="${base64.substring(0, 50)}", isEmpty=${!base64 || base64.trim() === ''}`)
-            })
-
-            // Convert base64 array to data URLs, filter out empty strings
-            images = data.data.binary_data_base64
-              .filter((base64: string) => base64 && base64.trim() !== '')
-              .map((base64: string, index: number) => {
-                console.log(`Processing image ${index}, base64 length: ${base64.length}`)
-
-                // If the base64 already includes data URI prefix, use it directly
-                if (base64.startsWith('data:image/')) {
-                  console.log(`Using existing data URL: ${base64.substring(0, 100)}...`)
-                  return base64
-                }
-
-                // Otherwise, create data URL (for backward compatibility)
-                // Check if it's PNG (starts with iVBORw0KGgo) or JPEG
-                const isPng = base64.startsWith('iVBORw0KGgo')
-                const mimeType = isPng ? 'image/png' : 'image/jpeg'
-
-                const dataUrl = `data:${mimeType};base64,${base64}`
-                console.log(`Created data URL: ${dataUrl.substring(0, 100)}...`)
-
-                return dataUrl
-              })
-            console.log('Processed images:', images.length)
+            images = processBase64Images(data.data.binary_data_base64)
           }
           // Handle mock response format
           else if (data.data && data.data.convertedImages && data.data.convertedImages.length > 0) {
@@ -352,6 +319,25 @@ export default function ImageConverter() {
     } finally {
       setConverting(false)
     }
+  }
+
+  // Helper function to process base64 images
+  const processBase64Images = (binaryDataBase64: string[]): string[] => {
+    return binaryDataBase64
+      .filter((base64: string) => base64 && base64.trim() !== '')
+      .map((base64: string) => {
+        // If the base64 already includes data URI prefix, use it directly
+        if (base64.startsWith('data:image/')) {
+          return base64
+        }
+
+        // Otherwise, create data URL (for backward compatibility)
+        // Check if it's PNG (starts with iVBORw0KGgo) or JPEG
+        const isPng = base64.startsWith('iVBORw0KGgo')
+        const mimeType = isPng ? 'image/png' : 'image/jpeg'
+
+        return `data:${mimeType};base64,${base64}`
+      })
   }
 
   const handleDrag = (e: React.DragEvent) => {
@@ -485,10 +471,7 @@ export default function ImageConverter() {
                       style={{ width: `${progress}%` }}
                     ></div>
                   </div>
-                  {taskId && (
-                    <p className="text-xs text-yellow-600 mt-2">Task ID: {taskId}</p>
-                  )}
-                </div>
+                  </div>
               )}
               
               {/* Convert Button */}

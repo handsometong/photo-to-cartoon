@@ -160,8 +160,7 @@ app.post("/api/convert", async (req, res) => {
     const imageBuffer = fs.readFileSync(imagePath)
     const imageBase64 = imageBuffer.toString('base64')
     
-    // console.log('Image converted to base64, length:', imageBase64.length)
-
+  
     // 调用火山引擎API进行图像转换 - 使用req_key和sub_req_key参数
     const requestConfig = await convertToCartoon(imageBase64, req_key || style || 'img2img_cartoon_style_usage', API_CONFIG, sub_req_key)
     
@@ -179,8 +178,7 @@ app.post("/api/convert", async (req, res) => {
     })
 
     const responseText = await response.text()
-    // console.log('Raw API Response:', responseText)
-
+  
     let result
     try {
       result = JSON.parse(responseText)
