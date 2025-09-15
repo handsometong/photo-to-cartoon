@@ -35,17 +35,24 @@ export const onRequestPost = async (context: Context) => {
     }
 
     // 验证文件类型
-    const allowedTypes = ['image/jpeg', 'image/png', 'image/webp'];
+    const allowedTypes = ['image/jpeg', 'image/png', 'image/webp', 'application/octet-stream'];
     const allowedExtensions = ['jpg', 'jpeg', 'png', 'webp'];
 
     // 获取文件名和扩展名
     const fileName = imageFile.name || `upload-${Date.now()}`;
     const fileExtension = fileName.split('.').pop()?.toLowerCase() || 'jpg';
 
-    // 标准化MIME类型 - image/jpg 实际上应该是 image/jpeg
-    const normalizedType = imageFile.type === 'image/jpg' ? 'image/jpeg' : imageFile.type;
+    // 标准化MIME类型 - 处理各种情况
+    let normalizedType = imageFile.type;
+    if (imageFile.type === 'image/jpg' || imageFile.type === 'application/octet-stream') {
+      normalizedType = 'image/jpeg';
+    }
 
-    if (!allowedTypes.includes(normalizedType) || !fileExtension || !allowedExtensions.includes(fileExtension)) {
+    // 如果MIME类型不标准，主要依赖文件扩展名验证
+    const isTypeValid = allowedTypes.includes(normalizedType) || normalizedType.startsWith('image/');
+    const isExtensionValid = fileExtension && allowedExtensions.includes(fileExtension);
+
+    if (!isTypeValid || !isExtensionValid) {
       return new Response(JSON.stringify({ error: 'Only JPEG, PNG, and WEBP images are allowed!' }), {
         status: 400,
         headers: { 'Content-Type': 'application/json' }
