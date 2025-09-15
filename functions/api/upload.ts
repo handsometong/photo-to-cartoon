@@ -43,13 +43,13 @@ export const onRequestPost = async (context: Context) => {
     const fileExtension = fileName.split('.').pop()?.toLowerCase() || 'jpg';
 
     // 标准化MIME类型 - 处理各种情况
-    let normalizedType = imageFile.type;
-    if (imageFile.type === 'image/jpg' || imageFile.type === 'application/octet-stream') {
+    let normalizedType = imageFile.type || 'application/octet-stream';
+    if (normalizedType === 'image/jpg' || normalizedType === 'application/octet-stream') {
       normalizedType = 'image/jpeg';
     }
 
     // 如果MIME类型不标准，主要依赖文件扩展名验证
-    const isTypeValid = allowedTypes.includes(normalizedType) || normalizedType.startsWith('image/');
+    const isTypeValid = allowedTypes.includes(normalizedType) || (normalizedType && normalizedType.startsWith('image/'));
     const isExtensionValid = fileExtension && allowedExtensions.includes(fileExtension);
 
     if (!isTypeValid || !isExtensionValid) {
