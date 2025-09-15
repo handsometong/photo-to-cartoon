@@ -36,7 +36,10 @@ export const onRequestPost = async (context: Context) => {
 
     // 验证文件类型
     const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp'];
-    if (!allowedTypes.includes(imageFile.type)) {
+    const fileExtension = imageFile.name.split('.').pop()?.toLowerCase();
+    const allowedExtensions = ['jpg', 'jpeg', 'png', 'webp'];
+
+    if (!allowedTypes.includes(imageFile.type) || !fileExtension || !allowedExtensions.includes(fileExtension)) {
       return new Response(JSON.stringify({ error: 'Only JPEG, PNG, and WEBP images are allowed!' }), {
         status: 400,
         headers: { 'Content-Type': 'application/json' }
