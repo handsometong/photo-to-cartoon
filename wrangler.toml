@@ -5,6 +5,10 @@ pages_build_output_dir = "out"
 [env.production]
 environment = "production"
 
+# Custom domains
+[[env.production.custom_domains]]
+domains = ["ai-cartoon-figure.club"]
+
 # R2 bucket for Pages
 [[env.production.r2_buckets]]
 binding = "R2_BUCKET"

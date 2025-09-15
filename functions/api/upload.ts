@@ -45,23 +45,7 @@ export const onRequestPost = async (context: Context) => {
     // 标准化MIME类型 - image/jpg 实际上应该是 image/jpeg
     const normalizedType = imageFile.type === 'image/jpg' ? 'image/jpeg' : imageFile.type;
 
-    console.log('File details:', {
-      name: imageFile.name,
-      type: imageFile.type,
-      normalizedType: normalizedType,
-      size: imageFile.size,
-      fileName: fileName,
-      fileExtension: fileExtension,
-      allowedTypes: allowedTypes,
-      isAllowedType: allowedTypes.includes(normalizedType),
-      isAllowedExtension: allowedExtensions.includes(fileExtension)
-    });
-
     if (!allowedTypes.includes(normalizedType) || !fileExtension || !allowedExtensions.includes(fileExtension)) {
-      console.log('Validation failed:', {
-        typeCheck: !allowedTypes.includes(normalizedType),
-        extensionCheck: !fileExtension || !allowedExtensions.includes(fileExtension)
-      });
       return new Response(JSON.stringify({ error: 'Only JPEG, PNG, and WEBP images are allowed!' }), {
         status: 400,
         headers: { 'Content-Type': 'application/json' }
