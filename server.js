@@ -32,6 +32,12 @@ app.use(express.static("public"))
 app.use("/uploads", express.static("uploads")) // 提供上传文件的静态访问
 app.use(express.json())
 
+// Log all requests
+app.use((req, res, next) => {
+  console.log(`${new Date().toISOString()} - ${req.method} ${req.url}`)
+  next()
+})
+
 // CORS中间件，允许跨域请求
 app.use((req, res, next) => {
   res.header('Access-Control-Allow-Origin', '*')
@@ -126,6 +132,8 @@ app.post("/api/upload", upload.single("image"), (req, res) => {
 
 // API endpoint for cartoon conversion using Volcengine
 app.post("/api/convert", async (req, res) => {
+  console.log('=== /api/convert called ===')
+  console.log('Request body:', req.body)
   try {
     const { filename, req_key, sub_req_key, style, quality, aspectRatio } = req.body
 
