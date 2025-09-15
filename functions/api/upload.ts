@@ -36,8 +36,27 @@ export const onRequestPost = async (context: Context) => {
 
     // 验证文件类型
     const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp'];
+
+    // 添加详细的调试日志
+    console.log('=== DEBUG UPLOAD INFO ===');
+    console.log('File object:', imageFile);
+    console.log('File type:', imageFile.type);
+    console.log('File name:', imageFile.name);
+    console.log('File size:', imageFile.size);
+    console.log('Allowed types:', allowedTypes);
+    console.log('Is type allowed?', allowedTypes.includes(imageFile.type));
+
     if (!allowedTypes.includes(imageFile.type)) {
-      return new Response(JSON.stringify({ error: 'Only JPEG, PNG, and WEBP images are allowed!' }), {
+      // 返回详细的错误信息用于调试
+      return new Response(JSON.stringify({
+        error: 'Only JPEG, PNG, and WEBP images are allowed!',
+        debug: {
+          receivedType: imageFile.type || 'undefined',
+          fileName: imageFile.name || 'undefined',
+          fileSize: imageFile.size || 0,
+          allowedTypes: allowedTypes
+        }
+      }), {
         status: 400,
         headers: { 'Content-Type': 'application/json' }
       });
