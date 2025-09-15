@@ -71,9 +71,11 @@ const upload = multer({
     fileSize: 10 * 1024 * 1024, // 10MB limit
   },
   fileFilter: (req, file, cb) => {
-    const allowedTypes = /jpeg|jpg|png|webp/
-    const extname = allowedTypes.test(path.extname(file.originalname).toLowerCase())
-    const mimetype = allowedTypes.test(file.mimetype)
+    const allowedMimeTypes = /image\/jpeg|image\/jpg|image\/png|image\/webp/
+    const allowedExtensions = /\.jpeg|\.jpg|\.png|\.webp/
+
+    const extname = allowedExtensions.test(path.extname(file.originalname).toLowerCase())
+    const mimetype = allowedMimeTypes.test(file.mimetype)
 
     if (mimetype && extname) {
       return cb(null, true)
