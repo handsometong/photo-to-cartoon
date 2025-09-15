@@ -283,19 +283,25 @@ export default function ImageConverter() {
       if (response.ok) {
         const data = await response.json()
         console.log('Conversion response:', data)
-        
+        console.log('Binary data base64:', data.data?.binary_data_base64)
+        console.log('Binary data length:', data.data?.binary_data_base64?.length)
+
         // Handle different response formats
         if (data.success) {
           let images = []
 
           // Handle real API response format
           if (data.data && data.data.binary_data_base64 && data.data.binary_data_base64.length > 0) {
-            // Convert base64 array to data URLs
-            images = data.data.binary_data_base64.map((base64: string, index: number) => {
-              // Determine MIME type based on index or format
-              const mimeType = data.data.format === 'png' ? 'image/png' : 'image/jpeg'
-              return `data:${mimeType};base64,${base64}`
-            })
+            // Convert base64 array to data URLs, filter out empty strings
+            images = data.data.binary_data_base64
+              .filter((base64: string) => base64 && base64.trim() !== '')
+              .map((base64: string, index: number) => {
+                console.log(`Processing image ${index}, base64 length: ${base64.length}`)
+                // Determine MIME type based on index or format
+                const mimeType = data.data.format === 'png' ? 'image/png' : 'image/jpeg'
+                return `data:${mimeType};base64,${base64}`
+              })
+            console.log('Processed images:', images.length)
           }
           // Handle mock response format
           else if (data.data && data.data.convertedImages && data.data.convertedImages.length > 0) {
