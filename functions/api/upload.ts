@@ -42,7 +42,22 @@ export const onRequestPost = async (context: Context) => {
     const fileName = imageFile.name || `upload-${Date.now()}`;
     const fileExtension = fileName.split('.').pop()?.toLowerCase() || 'jpg';
 
+    console.log('File details:', {
+      name: imageFile.name,
+      type: imageFile.type,
+      size: imageFile.size,
+      fileName: fileName,
+      fileExtension: fileExtension,
+      allowedTypes: allowedTypes,
+      isAllowedType: allowedTypes.includes(imageFile.type),
+      isAllowedExtension: allowedExtensions.includes(fileExtension)
+    });
+
     if (!allowedTypes.includes(imageFile.type) || !fileExtension || !allowedExtensions.includes(fileExtension)) {
+      console.log('Validation failed:', {
+        typeCheck: !allowedTypes.includes(imageFile.type),
+        extensionCheck: !fileExtension || !allowedExtensions.includes(fileExtension)
+      });
       return new Response(JSON.stringify({ error: 'Only JPEG, PNG, and WEBP images are allowed!' }), {
         status: 400,
         headers: { 'Content-Type': 'application/json' }
