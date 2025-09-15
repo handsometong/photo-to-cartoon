@@ -1,0 +1,9 @@
+name = "ai-cartoon-generator-workers"
+main = "functions/api/worker-test.js"
+
+[env.production]
+[env.production.vars]
+
+[[env.production.r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "ai-cartoon-uploads-pages"

@@ -13,3 +13,9 @@ domains = ["ai-cartoon-figure.club"]
 [[env.production.r2_buckets]]
 binding = "R2_BUCKET"
 bucket_name = "ai-cartoon-uploads-pages"
+
+# Environment variables
+[env.production.vars]
+API_PORT = "3000"
+VOLCENGINE_ACCESS_KEY_ID = "AKLTYTI4NDhmMjY0YmViNDg5MDk3MDFmZmJkY2Y3NzdkMzE"
+VOLCENGINE_SECRET_ACCESS_KEY = "TVdSak4yUTJNekl6WkRnME5HWXlPV0prTjJZMU5HRmxaRFl5TjJKaU56Yw=="

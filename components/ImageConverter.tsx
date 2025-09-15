@@ -8,6 +8,7 @@ export default function ImageConverter() {
   const { dictionary, locale } = useI18n()
   const [selectedFile, setSelectedFile] = useState<File | null>(null)
   const [uploadedFileName, setUploadedFileName] = useState<string>("")
+  const [uploadedImageData, setUploadedImageData] = useState<string>("")
   const [uploading, setUploading] = useState(false)
   const [converting, setConverting] = useState(false)
   const [convertedImages, setConvertedImages] = useState<string[]>([])
@@ -184,42 +185,50 @@ export default function ImageConverter() {
 
   const uploadFile = async (file: File) => {
     setUploading(true)
-    
+
     // Track upload start
     trackImageUpload(file.type, file.size)
-    
-    const formData = new FormData()
-    formData.append('image', file)
-    
-    try {
-      // Use relative path for Cloudflare Pages Functions
-      const response = await fetch('/api/upload', {
-        method: 'POST',
-        body: formData,
-      })
-      
-      if (response.ok) {
-        const data = await response.json()
-        if (data.success && data.data && data.data.filename) {
-          setUploadedFileName(data.data.filename)
-          console.log('File uploaded successfully:', data.data.filename)
+
+    // 读取文件为base64
+    const reader = new FileReader()
+    reader.onload = async (e) => {
+      const base64Data = e.target?.result as string
+      setUploadedImageData(base64Data)
+
+      const formData = new FormData()
+      formData.append('image', file)
+
+      try {
+        // Use relative path for Cloudflare Pages Functions
+        const response = await fetch('/api/upload', {
+          method: 'POST',
+          body: formData,
+        })
+
+        if (response.ok) {
+          const data = await response.json()
+          if (data.success && data.data && data.data.filename) {
+            setUploadedFileName(data.data.filename)
+            console.log('File uploaded successfully:', data.data.filename)
+          } else {
+            console.error('Upload failed: Invalid response format', data)
+            throw new Error('Invalid response format')
+          }
         } else {
-          console.error('Upload failed: Invalid response format', data)
-          throw new Error('Invalid response format')
+          const errorText = await response.text()
+          console.error('Upload failed with status:', response.status, 'Error:', errorText)
+          throw new Error(`Upload failed: ${response.status} ${errorText}`)
         }
-      } else {
-        const errorText = await response.text()
-        console.error('Upload failed with status:', response.status, 'Error:', errorText)
-        throw new Error(`Upload failed: ${response.status} ${errorText}`)
+      } catch (error) {
+        console.error('Error uploading file:', error)
+        // Show error to user
+        const errorMessage = error instanceof Error ? error.message : 'Unknown error'
+        alert(`Upload failed: ${errorMessage}`)
+      } finally {
+        setUploading(false)
       }
-    } catch (error) {
-      console.error('Error uploading file:', error)
-      // Show error to user
-      const errorMessage = error instanceof Error ? error.message : 'Unknown error'
-      alert(`Upload failed: ${errorMessage}`)
-    } finally {
-      setUploading(false)
     }
+    reader.readAsDataURL(file)
   }
 
   const handleConvert = async () => {
@@ -250,7 +259,12 @@ export default function ImageConverter() {
       filename: uploadedFileName,
       req_key: selectedStyleObj.reqKey
     }
-    
+
+    // 如果有图片数据，直接传递
+    if (uploadedImageData) {
+      requestBody.image_data = uploadedImageData
+    }
+
     // Add sub_req_key if it exists
     if (selectedStyleObj.subReqKey) {
       requestBody.sub_req_key = selectedStyleObj.subReqKey

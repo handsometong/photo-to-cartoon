@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Test</title>
+</head>
+<body>
+    <h1>File Upload Test</h1>
+    <input type="file" id="fileInput" accept="image/*">
+    <button onclick="testUpload()">Test Upload</button>
+    <div id="result"></div>
+
+    <script>
+        async function testUpload() {
+            const fileInput = document.getElementById('fileInput');
+            const file = fileInput.files[0];
+            const result = document.getElementById('result');
+
+            if (!file) {
+                result.innerHTML = 'Please select a file';
+                return;
+            }
+
+            result.innerHTML = 'Testing upload...';
+
+            // 显示文件信息
+            result.innerHTML += '<br>File name: ' + file.name;
+            result.innerHTML += '<br>File type: ' + file.type;
+            result.innerHTML += '<br>File size: ' + file.size;
+
+            // 测试上传
+            const formData = new FormData();
+            formData.append('image', file);
+
+            try {
+                const response = await fetch('/api/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+                result.innerHTML += '<br>Response status: ' + response.status;
+                result.innerHTML += '<br>Response data: ' + JSON.stringify(data, null, 2);
+            } catch (error) {
+                result.innerHTML += '<br>Error: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>R2 Binding Test</title>
+</head>
+<body>
+    <h1>R2 Binding Test</h1>
+    <button onclick="testR2()">Test R2 Connection</button>
+    <div id="result"></div>
+
+    <script>
+        async function testR2() {
+            const result = document.getElementById('result');
+            result.innerHTML = 'Testing R2 binding...';
+
+            try {
+                // 测试R2绑定
+                const response = await fetch('/api/test-r2');
+                const data = await response.json();
+
+                result.innerHTML += '<br>Response status: ' + response.status;
+                result.innerHTML += '<br>Response data: ' + JSON.stringify(data, null, 2);
+
+                if (data.success) {
+                    result.innerHTML += '<br>✅ R2 binding is working!';
+                } else {
+                    result.innerHTML += '<br>❌ R2 binding failed';
+                }
+            } catch (error) {
+                result.innerHTML += '<br>❌ Error: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>

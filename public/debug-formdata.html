@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FormData Debug Test</title>
+</head>
+<body>
+    <h1>FormData Debug Test</h1>
+    <input type="file" id="fileInput" accept="image/*">
+    <button onclick="debugFormData()">Debug FormData</button>
+    <div id="result"></div>
+
+    <script>
+        async function debugFormData() {
+            const fileInput = document.getElementById('fileInput');
+            const file = fileInput.files[0];
+            const result = document.getElementById('result');
+
+            if (!file) {
+                result.innerHTML = 'Please select a file';
+                return;
+            }
+
+            // 创建FormData并查看其内容
+            const formData = new FormData();
+            formData.append('image', file);
+
+            result.innerHTML = '<h3>FormData Debug Info:</h3>';
+
+            // 检查FormData的所有条目
+            const entries = [];
+            for (let [key, value] of formData.entries()) {
+                entries.push({
+                    key: key,
+                    value: value,
+                    valueType: typeof value,
+                    valueConstructor: value.constructor.name,
+                    isFile: value instanceof File,
+                    fileName: value.name,
+                    fileType: value.type,
+                    fileSize: value.size
+                });
+            }
+
+            result.innerHTML += '<pre>' + JSON.stringify(entries, null, 2) + '</pre>';
+        }
+    </script>
+</body>
+</html>
