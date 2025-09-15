@@ -292,14 +292,31 @@ export default function ImageConverter() {
 
           // Handle real API response format
           if (data.data && data.data.binary_data_base64 && data.data.binary_data_base64.length > 0) {
+            console.log('All binary_data_base64 entries:')
+            data.data.binary_data_base64.forEach((base64: string, i: number) => {
+              console.log(`Entry ${i}: length=${base64.length}, first 50 chars="${base64.substring(0, 50)}", isEmpty=${!base64 || base64.trim() === ''}`)
+            })
+
             // Convert base64 array to data URLs, filter out empty strings
             images = data.data.binary_data_base64
               .filter((base64: string) => base64 && base64.trim() !== '')
               .map((base64: string, index: number) => {
                 console.log(`Processing image ${index}, base64 length: ${base64.length}`)
-                // Determine MIME type based on index or format
-                const mimeType = data.data.format === 'png' ? 'image/png' : 'image/jpeg'
-                return `data:${mimeType};base64,${base64}`
+
+                // Handle base64 that might already include data URI prefix
+                let cleanBase64 = base64
+                if (base64.includes(',')) {
+                  cleanBase64 = base64.split(',')[1]
+                }
+
+                // Check if it's PNG (starts with iVBORw0KGgo) or JPEG
+                const isPng = cleanBase64.startsWith('iVBORw0KGgo')
+                const mimeType = isPng ? 'image/png' : 'image/jpeg'
+
+                const dataUrl = `data:${mimeType};base64,${cleanBase64}`
+                console.log(`Created data URL: ${dataUrl.substring(0, 100)}...`)
+
+                return dataUrl
               })
             console.log('Processed images:', images.length)
           }
