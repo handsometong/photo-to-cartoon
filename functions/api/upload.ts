@@ -36,8 +36,17 @@ export const onRequestPost = async (context: Context) => {
 
     // 验证文件类型
     const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp'];
-    const fileExtension = imageFile.name.split('.').pop()?.toLowerCase();
     const allowedExtensions = ['jpg', 'jpeg', 'png', 'webp'];
+
+    // 检查文件名是否存在
+    if (!imageFile.name) {
+      return new Response(JSON.stringify({ error: 'File name is missing' }), {
+        status: 400,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    }
+
+    const fileExtension = imageFile.name.split('.').pop()?.toLowerCase();
 
     if (!allowedTypes.includes(imageFile.type) || !fileExtension || !allowedExtensions.includes(fileExtension)) {
       return new Response(JSON.stringify({ error: 'Only JPEG, PNG, and WEBP images are allowed!' }), {
