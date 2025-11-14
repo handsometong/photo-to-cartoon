@@ -12,7 +12,7 @@ domains = ["ai-cartoon-figure.club"]
 # R2 bucket for Pages
 [[env.production.r2_buckets]]
 binding = "R2_BUCKET"
-bucket_name = "ai-cartoon-uploads-pages"
+bucket_name = "ai-cartoon-uploads"
 
 # Environment variables
 [env.production.vars]
