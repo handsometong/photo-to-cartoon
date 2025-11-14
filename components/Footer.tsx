@@ -8,7 +8,7 @@ export default function Footer() {
   return (
     <footer className="bg-gray-900 text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-4 gap-8">
+  <div className="grid md:grid-cols-5 gap-8">
           <div className="md:col-span-2">
             <div className="flex items-center space-x-2 mb-6">
               <div className="w-8 h-8 rounded-lg flex items-center justify-center overflow-hidden">
@@ -93,6 +93,64 @@ export default function Footer() {
               <li><a href="#help" className="text-gray-400 hover:text-white transition-colors">Help Center</a></li>
               <li><a href="#privacy" className="text-gray-400 hover:text-white transition-colors">Privacy Policy</a></li>
               <li><a href="#terms" className="text-gray-400 hover:text-white transition-colors">Terms of Service</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="text-lg font-semibold mb-6">
+              {dictionary?.footer?.external?.title || "External Links"}
+            </h3>
+            <ul className="space-y-4">
+              <li>
+                <a
+                  href="https://lowsadventure3.cc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.lowsadventure3 || "LowSadventure"}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://harrypotterhousequiz.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.harrypotterhousequiz || "Harry Potter House Quiz"}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://actionfigureai.co/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.actionfigureai || "ActionFigureAI"}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://futuremeai.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.futuremeai || "FutureMeAI"}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://lovetypetest.net"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.lovetypetest || "Love Type Test"}
+                </a>
+              </li>
             </ul>
           </div>
         </div>
