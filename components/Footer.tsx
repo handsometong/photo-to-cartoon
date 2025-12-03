@@ -151,6 +151,16 @@ export default function Footer() {
                   {dictionary?.footer?.external?.lovetypetest || "Love Type Test"}
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://kirkifyai.net/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.kirkifyai || "KirkifyAI"}
+                </a>
+              </li>
             </ul>
           </div>
         </div>
