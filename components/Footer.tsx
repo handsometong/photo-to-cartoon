@@ -161,6 +161,26 @@ export default function Footer() {
                   {dictionary?.footer?.external?.kirkifyai || "KirkifyAI"}
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://littleponytest.net/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.littleponytest || "Little Pony Test"}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://bojackhorsemanquiz.net/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-white transition-colors"
+                >
+                  {dictionary?.footer?.external?.bojackhorsemanquiz || "Bojack Horseman Quiz"}
+                </a>
+              </li>
             </ul>
           </div>
         </div>
